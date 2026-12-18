@@ -31,11 +31,11 @@ I explore the intersection of artificial intelligence, intelligent robotics, and
 | Embedded systems | Raspberry Pi · ESP32 · Arduino |
 | Engineering & development | Linux · Git · Docker · CAD |
 
-## Research methodology
+## Research Methodology
 
-**Question → Hypothesis → Implementation → Experiment → Verification**
+**Theory → Question → Hypothesis → Implementation → Experiment → Verification**
 
-My approach emphasizes systematic experimentation, reproducibility, and evidence-based engineering.
+I deepen my theoretical understanding through rigorous study of textbooks and Socratic questioning, emphasizing conceptual clarity and first-principles reasoning. My research approach combines theoretical foundations with systematic experimentation, reproducibility, and evidence-based engineering.
 
 ---
 
