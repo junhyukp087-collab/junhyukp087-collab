@@ -1,12 +1,11 @@
 <div align="center">
 
-# junhyeok-P
+# JunHyeok Park
 
-**Independent Researcher | Artificial Intelligence & Robotics**
+**Student Researcher | Artificial Intelligence & Robotics**
 
 Deep Reinforcement Learning · Embodied AI · Embedded Systems
 
-JunHyeok Park
 
 </div>
 
