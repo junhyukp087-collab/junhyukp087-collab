@@ -41,6 +41,6 @@ My approach emphasizes systematic experimentation, reproducibility, and evidence
 
 <div align="center">
 
-*Learning through research. Building through experimentation.*
+*Study hard. Be patient. Take one step at a time.*
 
 </div>
