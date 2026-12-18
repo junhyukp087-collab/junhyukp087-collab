@@ -6,6 +6,8 @@
 
 Deep Reinforcement Learning · Embodied AI · Embedded Systems
 
+JunHyeok Park
+
 </div>
 
 ---
